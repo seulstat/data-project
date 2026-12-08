@@ -13,3 +13,5 @@ data/Python_Practice2_Data.json
 data/Python_Practice1_Data.json
 error_records.json
 valid_records.csv
+# 별도 저장소(seulstat/test-project)
+test-project/
